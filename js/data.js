@@ -14,7 +14,7 @@ const BITACORA = [
   { fecha:"2026", tipo:"Proyecto", titulo:"Foja", proyecto:"foja", texto:"Sistema de gestión para estudios jurídicos (antes Legal Management System) con ASP.NET Core Web API, Entity Framework Core, PostgreSQL y React + Vite." },
   { fecha:"2025", tipo:"Formación", titulo:"Bootcamp AWS DevOps", cert:"aws", texto:"Globant · Academia Desafío LATAM. Infraestructura en la nube, CI/CD y automatización. Aprobado con certificación." },
   { fecha:"2024", tipo:"Proyecto", titulo:"Morandi & Asociados", proyecto:"morandi", texto:"Landing para un estudio jurídico, en tres idiomas, con consultas que llegan directo por WhatsApp o mail." },
-  { fecha:"2024", tipo:"Proyecto", titulo:"Piaceres", proyecto:"piaceres", texto:"Sitio de varias páginas para un restaurante, con menú, servicios y contacto." },
+  { fecha:"2024", tipo:"Proyecto", titulo:"Piaceres", proyecto:"piaceres", texto:"Sitio para un restaurante con carta online, filtro por sucursal según la ubicación y pago con Mercado Pago." },
   { fecha:"2024", tipo:"Formación", titulo:"Entré a la Tecnicatura", texto:"Tecnicatura Universitaria en Programación, UTN: Python, C#, SQL, JavaScript, React y más." },
   { fecha:"Curso", tipo:"Formación", titulo:"Formulación y Gestión de Proyectos", cert:"gestion", texto:"Curso de la Universidad Tecnológica Nacional, aprobado con certificado: cómo plantear, planificar y gestionar un proyecto." },
   { fecha:"2023", tipo:"Proyecto", titulo:"Reed", proyecto:"reed", texto:"Catálogo de productos dinámico con registro, inicio de sesión y seguridad basada en tokens." },
@@ -47,6 +47,6 @@ const PROYECTOS = [
   { id:"reed", titulo:"Reed", img:"img/proyectos/reed-2026.jpg", link:"https://reed-project-gilt.vercel.app/",
     texto:"Tienda online de ropa unisex con pago por Mercado Pago o transferencia, envío por zonas y seguimiento del pedido. Tiene un diseñador de remeras donde ves la prenda con tu diseño (de Reed, propio o creado con IA) y el precio al instante, packs para revendedores y un panel para manejar productos, stock y pedidos.",
     stack:["React","Express","MongoDB","Mercado Pago"] },
-  { id:"piaceres", titulo:"Piaceres", img:"img/proyectos/piaceres-1.jpg", link:"https://piaceres-resto.vercel.app/",
-    texto:"Sitio de varias páginas para un restaurante, con menú, servicios y contacto.", stack:["HTML","CSS","JavaScript"] }
+  { id:"piaceres", titulo:"Piaceres", imgs:["img/proyectos/piaceres-2.jpg", "img/proyectos/piaceres-3.jpg", "img/proyectos/piaceres-4.jpg", "img/proyectos/piaceres-1.jpg"], link:"https://piaceres-resto.vercel.app/",
+    texto:"Sitio para un restaurante con carta completa por categorías y buscador, filtro por sucursal según tu ubicación y pedidos para delivery, retiro o en el salón, con pago integrado por Mercado Pago.", stack:["Carta online","Filtro por sucursal","Pedidos","Mercado Pago"] }
 ];
