@@ -37,7 +37,7 @@ const PROYECTOS = [
     texto:"Red de puntos y premios para comercios de Tucumán, impulsada por la Federación Económica de Tucumán. Los clientes suman puntos con QR y canjean premios; cada comercio tiene su panel y la Federación ve las métricas de toda la red, con alertas y sugerencias de qué hacer.",
     stack:["Puntos con QR","Multi-comercio","Panel de la red","Informes en Excel"] },
   { id:"polaris", titulo:"POLARIS", caso:true,
-    imgs:["img/fappe/portada.jpg", "img/fappe/equipo.jpg", "img/fappe/maqueta.jpg", "img/fappe/monitor.jpg"],
+    imgs:["img/fappe/equipo.jpg", "img/fappe/maqueta.jpg", "img/fappe/monitor.jpg"], link:"https://github.com/lucianojfernandez11/polaris",
     texto:"Estacionamiento inteligente con ESP32: sensores que detectan cada auto, luces LED que muestran las plazas libres, un tótem con QR en la entrada y un panel con tarifas, socios y recaudación. Proyecto en equipo de 4 integrantes (3 de Programación y 1 de Ingeniería Electrónica), aprobado como Trabajo Final Integrador.",
     stack:["ESP32","ASP.NET Core","React","Three.js"] },
   { id:"foja", titulo:"Foja", caso:true, imgs:["img/proyectos/foja-1.jpg","img/proyectos/foja-2.jpg"], link:"https://foja-juridica.netlify.app/",
