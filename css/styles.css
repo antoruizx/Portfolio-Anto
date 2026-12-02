@@ -416,21 +416,21 @@ font{background:none!important;box-shadow:none!important}
 .case{scroll-margin-top:96px}
 
 /* Portadas de los casos de estudio dentro de un iPhone */
-.case-hero{align-items:flex-end}
-.case-hero .phone{position:absolute;z-index:2;top:26px;left:50%;transform:translateX(-50%);height:min(600px,calc(100% - 120px));aspect-ratio:9/19.5;border-radius:46px;padding:10px;background:#050507;
+.case-hero{align-items:flex-end;min-height:760px}
+.case-hero .phone{position:absolute;z-index:2;top:22px;left:50%;transform:translateX(-50%);height:min(700px,calc(100% - 44px));max-width:calc(100% - 40px);aspect-ratio:9/19.5;border-radius:54px;padding:11px;background:#050507;
   box-shadow:0 0 0 2px #77737f,0 0 0 3.5px #c9c5cf,0 0 0 5px #4b4853,0 30px 60px -18px #000,0 0 70px -10px var(--glow)}
 /* Dynamic Island */
-.case-hero .phone::after{content:"";position:absolute;top:19px;left:50%;transform:translateX(-50%);width:27%;height:21px;border-radius:999px;background:#000;z-index:3;box-shadow:inset 0 0 0 1px rgba(255,255,255,.05)}
+.case-hero .phone::after{content:"";position:absolute;top:22px;left:50%;transform:translateX(-50%);width:28%;height:25px;border-radius:999px;background:#000;z-index:3;box-shadow:inset 0 0 0 1px rgba(255,255,255,.05)}
 /* botones laterales: silencio y volumen a la izquierda, encendido a la derecha */
 .case-hero .phone-btns{position:absolute;inset:0;pointer-events:none}
 .case-hero .phone-btns::before,.case-hero .phone-btns::after{content:"";position:absolute;width:4px;border-radius:2px;background:linear-gradient(90deg,#4b4853,#a7a3ad,#4b4853)}
 .case-hero .phone-btns::before{left:-8px;top:17%;height:6%;box-shadow:0 calc(var(--h,600px)*.11) 0 0 #8d8a93}
 .case-hero .phone-btns::after{right:-8px;top:24%;height:13%}
-.case-hero .phone img{position:static;display:block;width:100%;height:100%;object-fit:cover;object-position:top center;border-radius:36px;border-top:40px solid #000;box-sizing:border-box;background:#000;opacity:1}
-.case-hero .phone-status{position:absolute;top:10px;left:10px;right:10px;height:40px;z-index:2;display:flex;align-items:center;justify-content:space-between;padding:0 20px 0 28px;color:#fff;font:600 12px/1 -apple-system,"SF Pro Text",var(--body);letter-spacing:.01em;pointer-events:none}
+.case-hero .phone img{position:static;display:block;width:100%;height:100%;object-fit:cover;object-position:top center;border-radius:43px;border-top:46px solid #000;box-sizing:border-box;background:#000;opacity:1}
+.case-hero .phone-status{position:absolute;top:11px;left:11px;right:11px;height:46px;z-index:2;display:flex;align-items:center;justify-content:space-between;padding:0 24px 0 34px;color:#fff;font:600 14px/1 -apple-system,"SF Pro Text",var(--body);letter-spacing:.01em;pointer-events:none}
 .case-hero .phone-icons{display:flex;align-items:center;gap:4px}
-.case-hero .phone-icons svg{height:9px;width:auto;fill:currentColor}
-.case-hero .phone-icons svg:last-child{height:10px}
+.case-hero .phone-icons svg{height:10px;width:auto;fill:currentColor}
+.case-hero .phone-icons svg:last-child{height:12px}
 .case-hero .phone-home{position:absolute;bottom:17px;left:50%;transform:translateX(-50%);width:34%;height:5px;border-radius:999px;background:rgba(255,255,255,.75);z-index:2;mix-blend-mode:difference}
 .case-hero .glass{z-index:3}
-@media (max-width:980px){.case-hero{min-height:560px}.case-hero .phone{height:calc(100% - 150px)}}
+@media (max-width:980px){.case-hero{min-height:720px}.case-hero .phone{height:calc(100% - 60px)}}
