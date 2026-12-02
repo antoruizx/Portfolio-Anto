@@ -296,6 +296,18 @@
   });
   card.addEventListener('pointerleave',()=>{card.style.transition='transform .6s cubic-bezier(.2,.8,.2,1)';card.style.transform='';setTimeout(()=>card.style.transition='',600);});
 
+  /* ---------- "Ver fotos" de cada caso de estudio: se abren y se vuelven a esconder ---------- */
+  document.addEventListener('click',e=>{
+    const b=e.target.closest('[data-fotos]'); if(!b) return;
+    const box=document.getElementById(b.dataset.fotos); if(!box) return;
+    const abrir=box.hidden; box.hidden=!abrir;
+    const principal=document.querySelector(`.fotos-btn[aria-controls="${box.id}"]`);
+    if(principal){ principal.setAttribute('aria-expanded',abrir); principal.querySelector('span').textContent=abrir?'Ocultar fotos':'Ver fotos'; }
+    const comportamiento=reduce?'auto':'smooth';
+    if(abrir) box.scrollIntoView({behavior:comportamiento,block:'start'});
+    else if(b.classList.contains('fotos-cerrar') && principal) principal.closest('.case').scrollIntoView({behavior:comportamiento,block:'start'});
+  });
+
   /* ---------- copiar email ---------- */
   const toast=document.getElementById('toast');
   const show=m=>{toast.textContent=m;toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),1800)};

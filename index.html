@@ -126,19 +126,14 @@
           <p>Lo presentamos en la FAPPE 2026 y quedó aprobado como Trabajo Final Integrador de la carrera.</p>
           <a class="go" href="#caso-polaris" style="display:inline-block;margin-top:auto;padding-top:16px">Ver el proyecto ↓</a>
         </article>
-        <article class="tile t-third">
+        <article class="tile t-half">
           <span class="status">Tecnicatura</span>
           <h3>Cursado completo</h3>
           <p>Todas las materias cursadas: algunas ya aprobadas y otras esperando la nota final.</p>
           <div class="progress" aria-hidden="true"><span style="width:100%"></span></div>
           <div class="progress-label"><span>2024</span><span>Cursado 2026 ✓</span></div>
         </article>
-        <article class="tile t-third">
-          <span class="status">Próximamente</span>
-          <h3>Un proyecto nuevo en camino</h3>
-          <p>Estoy desarrollando una plataforma para un cliente. Todavía no puedo contar más: cuando se lance, va a estar acá.</p>
-        </article>
-        <article class="tile t-third">
+        <article class="tile t-half">
           <span class="status">Emprendimiento</span>
           <h3>Páginas y sistemas a medida</h3>
           <p>Landing pages, sitios y sistemas para negocios, junto a un equipo de vendedoras.</p>
@@ -183,11 +178,12 @@
           <article class="tile case-item"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><path d="M14 14h2v2h-2zM18 18h2v2h-2zM14 18h2M18 14h2"/></svg></span><div><h3>Tótem en la entrada</h3><p>Al detectar un auto, el tótem muestra un QR: el cliente elige su plaza desde el celular y sube la barrera. Al salir, se emite el ticket solo.</p></div></article>
         </div>
         <div class="tile case-hero">
-          <img src="img/fappe/banner.jpg" alt="Banner de la FAPPE 2026 en la UTN Facultad Regional Tucumán" loading="lazy" style="object-position:center 20%">
+          <div class="phone"><img src="img/fappe/banner.jpg" alt="Banner de la FAPPE 2026 en la UTN Facultad Regional Tucumán" loading="lazy"></div>
           <div class="glass">
             <span class="brandmini notranslate" translate="no"><i></i>POLARIS</span>
             <span class="status live" style="align-self:flex-start">TFI aprobado</span>
             <b>Presentado en la FAPPE 2026, la feria de proyectos de la UTN Tucumán.</b>
+            <button class="fotos-btn" type="button" data-fotos="fotos-polaris" aria-controls="fotos-polaris" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="m21 16-5-5-9 8"/></svg><span>Ver fotos</span> <small>5</small></button>
           </div>
         </div>
         <div class="case-col">
@@ -197,13 +193,16 @@
         </div>
       </div>
       <div class="strip" aria-label="Tecnologías de POLARIS"><span class="tag">ESP32</span><span class="tag">Sensores HC-SR04</span><span class="tag">LEDs WS2812B</span><span class="tag">C# · ASP.NET Core</span><span class="tag">PostgreSQL</span><span class="tag">React + TypeScript</span><span class="tag">Three.js</span><span class="tag">Docker</span></div>
-      <p class="kicker" style="margin:40px 0 14px">Fotos de la FAPPE 2026</p>
+      <div class="case-fotos" id="fotos-polaris" hidden>
+      <p class="kicker" style="margin:0 0 14px">Fotos de la FAPPE 2026</p>
       <div class="gallery" data-kicker="FAPPE 2026" data-titulo="POLARIS en la FAPPE" data-org="UTN · Facultad Regional Tucumán" data-estado="TFI aprobado">
         <a href="img/fappe/equipo.jpg" target="_blank" rel="noopener"><img src="img/fappe/equipo.jpg" alt="Parte del equipo de POLARIS en el stand de la FAPPE" loading="lazy"></a>
         <a href="img/fappe/maqueta.jpg" target="_blank" rel="noopener"><img src="img/fappe/maqueta.jpg" alt="Maqueta del estacionamiento con barrera, plazas y la electrónica a la vista" loading="lazy"></a>
         <a href="img/fappe/monitor.jpg" target="_blank" rel="noopener"><img src="img/fappe/monitor.jpg" alt="Monitor en vivo de POLARIS: plazas libres, sensores, tótem de la entrada y simulador 3D" loading="lazy"></a>
         <a href="img/fappe/banner.jpg" target="_blank" rel="noopener"><img src="img/fappe/banner.jpg" alt="Banner de la FAPPE 2026 en la UTN Facultad Regional Tucumán" loading="lazy"></a>
         <a href="img/fappe/companeras.jpg" target="_blank" rel="noopener"><img src="img/fappe/companeras.jpg" alt="Selfie con una compañera del equipo frente al afiche" loading="lazy"></a>
+      </div>
+        <button class="fotos-btn fotos-cerrar" type="button" data-fotos="fotos-polaris">Ocultar fotos ↑</button>
       </div>
     </section>
 
@@ -219,11 +218,12 @@
           <article class="tile case-item"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M7 9.5v5M17 9.5v5"/></svg></span><div><h3>Caja que cierra sola</h3><p>Ventas con hasta 3 formas de pago combinadas y señas que reservan la prenda. Al cerrar el día se cuenta el efectivo y sale el comprobante en PDF y Excel.</p></div></article>
         </div>
         <div class="tile case-hero">
-          <img src="img/indira/celular.jpg" alt="Inicio del panel de Indira Style en el celular: saludo, accesos rápidos y lo vendido en el día" loading="lazy" style="object-position:center top">
+          <div class="phone"><img src="img/indira/celular.jpg" alt="Inicio del panel de Indira Style en el celular: saludo, accesos rápidos y lo vendido en el día" loading="lazy"></div>
           <div class="glass">
             <span class="brandmini notranslate" translate="no"><i></i>Indira Style</span>
             <span class="status live" style="align-self:flex-start">Cliente real</span>
             <b>Con NetBird, la compu del local, la notebook y el celular ven lo mismo: una venta en uno actualiza el stock y la caja en todos.</b>
+            <button class="fotos-btn" type="button" data-fotos="fotos-indira" aria-controls="fotos-indira" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="m21 16-5-5-9 8"/></svg><span>Ver fotos</span> <small>5</small></button>
           </div>
         </div>
         <div class="case-col">
@@ -233,13 +233,16 @@
         </div>
       </div>
       <div class="strip notranslate" translate="no" aria-label="Tecnologías de Indira Style"><span class="tag">React</span><span class="tag">Vite</span><span class="tag">Node.js</span><span class="tag">SQLite</span><span class="tag">Excel (SheetJS)</span><span class="tag">PDF (jsPDF)</span><span class="tag">NetBird (VPN)</span><span class="tag">Google Drive</span></div>
-      <p class="kicker" style="margin:40px 0 14px">Pantallas del panel · con datos de ejemplo</p>
+      <div class="case-fotos" id="fotos-indira" hidden>
+      <p class="kicker" style="margin:0 0 14px">Pantallas del panel · con datos de ejemplo</p>
       <div class="gallery gallery-wide" data-kicker="Indira Style" data-etiqueta="Pantalla" data-titulo="Panel de control" data-org="Pantallas con datos de ejemplo" data-estado="Cliente real">
         <a href="img/indira/stock.jpg" target="_blank" rel="noopener"><img src="img/indira/stock.jpg" alt="Stock: categorías, carga por código y listado de prendas con su ganancia" loading="lazy"></a>
         <a href="img/indira/estadisticas.jpg" target="_blank" rel="noopener"><img src="img/indira/estadisticas.jpg" alt="Estadísticas: total vendido, ticket promedio, clienta del mes y prenda más vendida" loading="lazy"></a>
         <a href="img/indira/caja.jpg" target="_blank" rel="noopener"><img src="img/indira/caja.jpg" alt="Caja diaria: apertura con fondo e historial de cierres con control de efectivo" loading="lazy"></a>
         <a href="img/indira/marketing.jpg" target="_blank" rel="noopener"><img src="img/indira/marketing.jpg" alt="Calendario de ventas con fechas comerciales, feriados y eventos propios" loading="lazy"></a>
         <a href="img/proyectos/indira-2.jpg" target="_blank" rel="noopener"><img src="img/proyectos/indira-2.jpg" alt="Pantalla de inicio de sesión del panel" loading="lazy"></a>
+      </div>
+        <button class="fotos-btn fotos-cerrar" type="button" data-fotos="fotos-indira">Ocultar fotos ↑</button>
       </div>
     </section>
 
@@ -255,11 +258,12 @@
           <article class="tile case-item"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span><div><h3>Acceso seguro</h3><p>Inicio de sesión protegido con tokens y recuperación de contraseña mediante un código de verificación que llega por mail.</p></div></article>
         </div>
         <div class="tile case-hero">
-          <img id="caseImg" src="img/proyectos/foja-panel.png" alt="Panel principal de Foja: menú lateral y resumen del estudio">
+          <div class="phone"><img src="img/foja/celular.jpg" alt="Inicio de sesión de Foja en el celular" loading="lazy"></div>
           <div class="glass">
             <span class="brandmini"><i></i>Foja</span>
             <span class="status live" style="align-self:flex-start">Multi-estudio</span>
             <b>Cada estudio entra a su propio espacio, con sus datos aislados.</b>
+            <button class="fotos-btn" type="button" data-fotos="fotos-foja" aria-controls="fotos-foja" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="m21 16-5-5-9 8"/></svg><span>Ver fotos</span> <small>3</small></button>
           </div>
         </div>
         <div class="case-col">
@@ -269,6 +273,15 @@
         </div>
       </div>
       <div class="strip" aria-label="Tecnologías de Foja"><span class="tag">C# · ASP.NET Core Web API</span><span class="tag">Entity Framework Core</span><span class="tag">PostgreSQL</span><span class="tag">React + Vite</span><span class="tag">JWT</span><span class="tag">Envío de mails con Brevo</span></div>
+      <div class="case-fotos" id="fotos-foja" hidden>
+      <p class="kicker" style="margin:0 0 14px">Pantallas del sistema</p>
+      <div class="gallery gallery-wide" data-kicker="Foja" data-etiqueta="Pantalla" data-titulo="Gestión para estudios jurídicos" data-org="foja-juridica.netlify.app" data-estado="En desarrollo">
+        <a href="img/proyectos/foja-panel.png" target="_blank" rel="noopener"><img src="img/proyectos/foja-panel.png" alt="Panel principal de Foja: menú lateral y resumen del estudio" loading="lazy"></a>
+        <a href="img/proyectos/foja-1.jpg" target="_blank" rel="noopener"><img src="img/proyectos/foja-1.jpg" alt="Pantalla de Foja" loading="lazy"></a>
+        <a href="img/proyectos/foja-2.jpg" target="_blank" rel="noopener"><img src="img/proyectos/foja-2.jpg" alt="Pantalla de Foja" loading="lazy"></a>
+      </div>
+        <button class="fotos-btn fotos-cerrar" type="button" data-fotos="fotos-foja">Ocultar fotos ↑</button>
+      </div>
     </section>
 
     <section id="caso-morandi">
@@ -283,11 +296,12 @@
           <article class="tile case-item"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><div><h3>Tres idiomas</h3><p>Español, inglés y portugués. Detecta el idioma del navegador y recuerda el que elegiste para la próxima visita.</p></div></article>
         </div>
         <div class="tile case-hero">
-          <img src="img/proyectos/morandi-1.jpg" alt="Portada de Morandi &amp; Asociados: título, botones de consulta y estadísticas del estudio" loading="lazy">
+          <div class="phone"><img src="img/morandi/celular.jpg" alt="Portada de Morandi &amp; Asociados en el celular: título y botón de consulta por WhatsApp" loading="lazy"></div>
           <div class="glass">
             <span class="brandmini notranslate" translate="no"><i></i>Morandi &amp; Asociados</span>
             <span class="status live" style="align-self:flex-start">Landing page</span>
             <b>Diseño sobrio en azul y dorado, con animaciones suaves al recorrer la página.</b>
+            <button class="fotos-btn" type="button" data-fotos="fotos-morandi" aria-controls="fotos-morandi" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="m21 16-5-5-9 8"/></svg><span>Ver fotos</span> <small>5</small></button>
           </div>
         </div>
         <div class="case-col">
@@ -297,6 +311,17 @@
         </div>
       </div>
       <div class="strip" aria-label="Tecnologías de Morandi &amp; Asociados"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Tailwind CSS</span><span class="tag">Vite</span><span class="tag">shadcn/ui</span><span class="tag">i18n ES · EN · PT</span></div>
+      <div class="case-fotos" id="fotos-morandi" hidden>
+      <p class="kicker" style="margin:0 0 14px">Secciones de la landing</p>
+      <div class="gallery gallery-wide" data-kicker="Morandi &amp; Asociados" data-etiqueta="Sección" data-titulo="Landing del estudio" data-org="morandi-asoc.vercel.app" data-estado="En línea">
+        <a href="img/proyectos/morandi-1.jpg" target="_blank" rel="noopener"><img src="img/proyectos/morandi-1.jpg" alt="Portada de Morandi &amp; Asociados con botones de consulta y estadísticas" loading="lazy"></a>
+        <a href="img/morandi/areas.jpg" target="_blank" rel="noopener"><img src="img/morandi/areas.jpg" alt="Áreas de práctica del estudio" loading="lazy"></a>
+        <a href="img/morandi/estudio.jpg" target="_blank" rel="noopener"><img src="img/morandi/estudio.jpg" alt="El estudio: historia y forma de trabajar" loading="lazy"></a>
+        <a href="img/morandi/equipo.jpg" target="_blank" rel="noopener"><img src="img/morandi/equipo.jpg" alt="Equipo de abogados" loading="lazy"></a>
+        <a href="img/morandi/preguntas.jpg" target="_blank" rel="noopener"><img src="img/morandi/preguntas.jpg" alt="Preguntas frecuentes" loading="lazy"></a>
+      </div>
+        <button class="fotos-btn fotos-cerrar" type="button" data-fotos="fotos-morandi">Ocultar fotos ↑</button>
+      </div>
     </section>
 
     <section id="caso-reed">
@@ -311,11 +336,12 @@
           <article class="tile case-item"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span><div><h3>Pagos seguros</h3><p>Mercado Pago con webhooks firmados. Los precios se recalculan en el servidor y el stock se descuenta una sola vez, cuando se aprueba el pago.</p></div></article>
         </div>
         <div class="tile case-hero">
-          <img src="img/reed/celular.jpg" alt="Inicio de Reed en el celular: "Ropa ancha para días largos" y dos modelos con remeras oversize" loading="lazy" style="object-position:center top">
+          <div class="phone"><img src="img/reed/celular.jpg" alt="Inicio de Reed en el celular: "Ropa ancha para días largos" y dos modelos con remeras oversize" loading="lazy"></div>
           <div class="glass">
             <span class="brandmini notranslate" translate="no"><i></i>Reed</span>
             <span class="status live" style="align-self:flex-start">E-commerce</span>
             <b>La misma tienda, pensada también para el celular.</b>
+            <button class="fotos-btn" type="button" data-fotos="fotos-reed" aria-controls="fotos-reed" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="m21 16-5-5-9 8"/></svg><span>Ver fotos</span> <small>4</small></button>
           </div>
         </div>
         <div class="case-col">
@@ -325,12 +351,15 @@
         </div>
       </div>
       <div class="strip notranslate" translate="no" aria-label="Tecnologías de Reed"><span class="tag">React 19</span><span class="tag">React Router 7</span><span class="tag">Vite</span><span class="tag">Node.js · Express 5</span><span class="tag">MongoDB Atlas</span><span class="tag">Mercado Pago</span><span class="tag">OpenAI Images</span><span class="tag">JWT · bcrypt</span><span class="tag">Vercel</span></div>
-      <p class="kicker" style="margin:40px 0 14px">Pantallas de la tienda</p>
+      <div class="case-fotos" id="fotos-reed" hidden>
+      <p class="kicker" style="margin:0 0 14px">Pantallas de la tienda</p>
       <div class="gallery gallery-wide" data-kicker="Reed" data-etiqueta="Pantalla" data-titulo="Tienda online" data-org="reed-project-gilt.vercel.app" data-estado="En línea">
         <a href="img/reed/inicio.jpg" target="_blank" rel="noopener"><img src="img/reed/inicio.jpg" alt="Inicio de Reed: portada con fotos de la colección oversize" loading="lazy"></a>
         <a href="img/reed/disena.jpg" target="_blank" rel="noopener"><img src="img/reed/disena.jpg" alt="Diseñá tu remera: vista previa de la remera, elección de modelo y precio al instante" loading="lazy"></a>
         <a href="img/reed/tienda.jpg" target="_blank" rel="noopener"><img src="img/reed/tienda.jpg" alt="Toda la tienda: filtros por categoría, talle y color con la grilla de productos" loading="lazy"></a>
         <a href="img/reed/revende.jpg" target="_blank" rel="noopener"><img src="img/reed/revende.jpg" alt="Revendé con Reed: packs con precio cerrado para emprendedores" loading="lazy"></a>
+      </div>
+        <button class="fotos-btn fotos-cerrar" type="button" data-fotos="fotos-reed">Ocultar fotos ↑</button>
       </div>
     </section>
 
@@ -346,11 +375,12 @@
           <article class="tile case-item"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><path d="M14 14h2v2h-2zM18 18h2v2h-2zM14 18h2M18 14h2"/></svg></span><div><h3>Pedí desde la mesa</h3><p>Cada mesa tiene un QR que abre la carta en modo salón con su número. Una página interna genera e imprime los QR de todas las mesas.</p></div></article>
         </div>
         <div class="tile case-hero">
-          <img src="img/piaceres/celular.jpg" alt="Inicio de Piaceres en el celular: plato destacado, botón para pedir y modos delivery, retiro y salón" loading="lazy" style="object-position:center top">
+          <div class="phone"><img src="img/piaceres/celular.jpg" alt="Inicio de Piaceres en el celular: plato destacado, botón para pedir y modos delivery, retiro y salón" loading="lazy"></div>
           <div class="glass">
             <span class="brandmini notranslate" translate="no"><i></i>Piaceres</span>
             <span class="status live" style="align-self:flex-start">Sitio web</span>
             <b>Pensado primero para el celular, con la navegación abajo al alcance del pulgar.</b>
+            <button class="fotos-btn" type="button" data-fotos="fotos-piaceres" aria-controls="fotos-piaceres" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="m21 16-5-5-9 8"/></svg><span>Ver fotos</span> <small>3</small></button>
           </div>
         </div>
         <div class="case-col">
@@ -360,11 +390,14 @@
         </div>
       </div>
       <div class="strip notranslate" translate="no" aria-label="Tecnologías de Piaceres"><span class="tag">React</span><span class="tag">Vite</span><span class="tag">React Router</span><span class="tag">Mercado Pago</span><span class="tag">Vercel Functions</span><span class="tag">PostgreSQL (Neon)</span><span class="tag">Geolocalización</span><span class="tag">QR</span></div>
-      <p class="kicker" style="margin:40px 0 14px">Pantallas del sitio</p>
+      <div class="case-fotos" id="fotos-piaceres" hidden>
+      <p class="kicker" style="margin:0 0 14px">Pantallas del sitio</p>
       <div class="gallery gallery-wide" data-kicker="Piaceres" data-etiqueta="Pantalla" data-titulo="Sitio del restaurante" data-org="piaceres-resto.vercel.app" data-estado="En línea">
         <a href="img/proyectos/piaceres-2.jpg" target="_blank" rel="noopener"><img src="img/proyectos/piaceres-2.jpg" alt="Inicio de Piaceres: plato destacado, pedido y promos del día" loading="lazy"></a>
         <a href="img/piaceres/carta.jpg" target="_blank" rel="noopener"><img src="img/piaceres/carta.jpg" alt="La carta: buscador, categorías, filtros y platos en promo" loading="lazy"></a>
         <a href="img/piaceres/historia.jpg" target="_blank" rel="noopener"><img src="img/piaceres/historia.jpg" alt="Historia del restaurante: la cocina de Sofía" loading="lazy"></a>
+      </div>
+        <button class="fotos-btn fotos-cerrar" type="button" data-fotos="fotos-piaceres">Ocultar fotos ↑</button>
       </div>
     </section>
 
