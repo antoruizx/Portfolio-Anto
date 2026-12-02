@@ -295,15 +295,4 @@
     card.style.setProperty('--gx',x*100+'%'); card.style.setProperty('--gy',y*100+'%'); card.style.setProperty('--ang',(200+(x-.5)*80)+'deg');
   });
   card.addEventListener('pointerleave',()=>{card.style.transition='transform .6s cubic-bezier(.2,.8,.2,1)';card.style.transform='';setTimeout(()=>card.style.transition='',600);});
-
-  /* ---------- copiar email ---------- */
-  const toast=document.getElementById('toast');
-  const show=m=>{toast.textContent=m;toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),1800)};
-  document.getElementById('copy').addEventListener('click',()=>{
-    const txt=document.getElementById('mail').textContent;
-    navigator.clipboard.writeText(txt).then(()=>show('Email copiado'),()=>{
-      const r=document.createRange(); r.selectNodeContents(document.getElementById('mail'));
-      const s=getSelection(); s.removeAllRanges(); s.addRange(r); show('Seleccionado: copialo con Ctrl+C');
-    });
-  });
 })();
