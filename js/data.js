@@ -34,7 +34,7 @@ const CERTS = {
 
 const PROYECTOS = [
   { id:"indira", titulo:"Indira Style · Panel de control", caso:true, link:"https://indira-style.vercel.app/", imgs:["img/proyectos/indira-1.jpg", "img/proyectos/indira-2.jpg"],
-    texto:"Sistema interno para una tienda de ropa de Tucumán, hecho para un cliente real. Stock con código por prenda e importación desde Excel, caja registradora con pagos combinados, señas, caja diaria con cierre y comprobantes en PDF, fichas de clientas, estadísticas con sugerencias de reposición y un calendario de fechas comerciales. Funciona en la computadora del local, sin pagar servidor, con usuarios y permisos, registro de actividad y respaldos automáticos en Google Drive. Lo que viene: tickets fiscales con ARCA.",
+    texto:"Sistema interno para una tienda de ropa de Tucumán, hecho para un cliente real. Stock con código por prenda e importación desde Excel, caja registradora con pagos combinados, señas, caja diaria con cierre y comprobantes en PDF, fichas de clientas, estadísticas con sugerencias de reposición y un calendario de fechas comerciales. Funciona en la computadora del local, sin pagar servidor, y con NetBird se usa desde todos los dispositivos con los cambios en tiempo real. Tiene usuarios y permisos, registro de actividad y respaldos automáticos en Google Drive. Lo que viene: tickets fiscales con ARCA.",
     stack:["React","Node.js","SQLite","Excel · PDF"] },
   { id:"polaris", titulo:"POLARIS", caso:true,
     img:"img/fappe/equipo.jpg", link:"https://github.com/lucianojfernandez11/polaris",
