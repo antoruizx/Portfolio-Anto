@@ -50,7 +50,7 @@
       <div class="proj-body">
         ${p.destacado?'<span class="feat-badge">Proyecto destacado</span>':''}<h3>${esc(p.titulo)}</h3><p>${esc(p.texto)}</p>
         <div class="proj-foot"><div class="stackgrid notranslate" translate="no">${p.stack.map(s=>`<span class="tag">${esc(s)}</span>`).join('')}</div>
-        <span style="display:flex;gap:16px;flex-wrap:wrap">${p.caso?'<a class="go" href="#caso-${p.id}">Caso de estudio ↓</a>':''}${p.link?`<a class="go" href="${p.link}" target="_blank" rel="noopener">Ver proyecto ↗</a>`:''}</span></div>
+        <span style="display:flex;gap:16px;flex-wrap:wrap">${p.caso?`<a class="go" href="#caso-${p.id}">Caso de estudio ↓</a>`:''}${p.link?`<a class="go" href="${p.link}" target="_blank" rel="noopener">Ver proyecto ↗</a>`:''}</span></div>
       </div>
     </article>`).join('');
 
@@ -295,4 +295,15 @@
     card.style.setProperty('--gx',x*100+'%'); card.style.setProperty('--gy',y*100+'%'); card.style.setProperty('--ang',(200+(x-.5)*80)+'deg');
   });
   card.addEventListener('pointerleave',()=>{card.style.transition='transform .6s cubic-bezier(.2,.8,.2,1)';card.style.transform='';setTimeout(()=>card.style.transition='',600);});
+
+  /* ---------- copiar email ---------- */
+  const toast=document.getElementById('toast');
+  const show=m=>{toast.textContent=m;toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),1800)};
+  document.getElementById('copy').addEventListener('click',()=>{
+    const txt=document.getElementById('mail').textContent;
+    navigator.clipboard.writeText(txt).then(()=>show('Email copiado'),()=>{
+      const r=document.createRange(); r.selectNodeContents(document.getElementById('mail'));
+      const s=getSelection(); s.removeAllRanges(); s.addRange(r); show('Seleccionado: copialo con Ctrl+C');
+    });
+  });
 })();
