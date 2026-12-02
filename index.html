@@ -116,9 +116,9 @@
       <div class="bento">
         <article class="tile t-feature">
           <span class="status live">En desarrollo</span>
-          <h3>ARsuma, la red de puntos de Tucumán</h3>
-          <p style="max-width:52ch">Los clientes suman puntos comprando en los comercios de la red y los canjean por premios. Cada comercio tiene su panel, y la Federación Económica de Tucumán ve las métricas de toda la red.</p>
-          <a class="go" href="https://www.arsuma.com.ar/" target="_blank" rel="noopener" style="display:inline-block;margin-top:16px">Visitar ARsuma ↗</a>
+          <h3>Foja, gestión para estudios jurídicos</h3>
+          <p style="max-width:52ch">Clientes, expedientes, tareas, vencimientos y honorarios en un solo lugar. Lo estoy convirtiendo en multi-estudio: varios estudios usan la misma app, cada uno con sus datos aislados.</p>
+          <a class="go" href="#caso-foja" style="display:inline-block;margin-top:16px">Ver caso de estudio ↓</a>
         </article>
         <article class="tile t-count">
           <span class="status live">TFI aprobado</span>
@@ -134,9 +134,9 @@
           <div class="progress-label"><span>2024</span><span>Cursado 2026 ✓</span></div>
         </article>
         <article class="tile t-third">
-          <span class="status live">En desarrollo</span>
-          <h3>Foja</h3>
-          <p>Gestión de clientes, casos y tareas para estudios jurídicos, con ASP.NET Core y React.</p>
+          <span class="status">Próximamente</span>
+          <h3>Un proyecto nuevo en camino</h3>
+          <p>Estoy desarrollando una plataforma para un cliente. Todavía no puedo contar más: cuando se lance, va a estar acá.</p>
         </article>
         <article class="tile t-third">
           <span class="status">Emprendimiento</span>
@@ -210,7 +210,7 @@
     <section id="caso-indira">
       <div class="sec-head">
         <div><p class="kicker">Caso de estudio · <span class="notranslate" translate="no">Indira Style</span></p><h2>Un panel para manejar una tienda de ropa</h2></div>
-        <p class="sub">Sistema interno para Indira Style, una tienda boho chic de Tucumán. Lo hice para un cliente real y lo entregué en 2 semanas, con todo el stock del local ya cargado.</p>
+        <p class="sub">Sistema interno para Indira Style, una tienda boho chic de Tucumán. Lo hice para un cliente real: lo entregué en 2 semanas, con todo el stock cargado, y ya está instalado en el local.</p>
       </div>
       <div class="case">
         <div class="case-col case-col-left">
@@ -297,6 +297,75 @@
         </div>
       </div>
       <div class="strip" aria-label="Tecnologías de Morandi &amp; Asociados"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Tailwind CSS</span><span class="tag">Vite</span><span class="tag">shadcn/ui</span><span class="tag">i18n ES · EN · PT</span></div>
+    </section>
+
+    <section id="caso-reed">
+      <div class="sec-head">
+        <div><p class="kicker">Caso de estudio · <span class="notranslate" translate="no">Reed</span></p><h2>Una tienda con diseñador de remeras</h2></div>
+        <p class="sub">Tienda online de ropa unisex oversize, hecha de punta a punta: catálogo, carrito, pagos, cuentas de usuario y un panel para administrarla.</p>
+      </div>
+      <div class="case">
+        <div class="case-col case-col-left">
+          <article class="tile case-item"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><h3>El desafío</h3><p>Vender remeras personalizadas sin ida y vuelta por WhatsApp: que el cliente vea cómo queda su diseño y cuánto cuesta antes de pagar.</p></div></article>
+          <article class="tile case-item"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3 3 6l2 5 3-1v11h8V10l3 1 2-5-5-3a4 4 0 0 1-8 0z"/></svg></span><div><h3>Diseñador de remeras</h3><p>4 modelos que cambian de color al instante. El diseño se arrastra adelante o atrás, y el tamaño de estampa y el precio salen solos. Se puede subir una imagen, quitarle el fondo con IA o crear un diseño desde un texto.</p></div></article>
+          <article class="tile case-item"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span><div><h3>Pagos seguros</h3><p>Mercado Pago con webhooks firmados. Los precios se recalculan en el servidor y el stock se descuenta una sola vez, cuando se aprueba el pago.</p></div></article>
+        </div>
+        <div class="tile case-hero">
+          <img src="img/reed/celular.jpg" alt="Inicio de Reed en el celular: "Ropa ancha para días largos" y dos modelos con remeras oversize" loading="lazy" style="object-position:center top">
+          <div class="glass">
+            <span class="brandmini notranslate" translate="no"><i></i>Reed</span>
+            <span class="status live" style="align-self:flex-start">E-commerce</span>
+            <b>La misma tienda, pensada también para el celular.</b>
+          </div>
+        </div>
+        <div class="case-col">
+          <article class="tile case-decision"><p class="kicker">Decisión de diseño</p><h3>Un solo cálculo de precios</h3><p>La fórmula de las remeras personalizadas está en un archivo que comparten el navegador y el servidor: lo que ve el cliente es exactamente lo que se le cobra.</p></article>
+          <article class="tile"><p class="kicker">Secciones</p><div class="stackgrid"><span class="tag">Tienda</span><span class="tag">Producto</span><span class="tag">Carrito</span><span class="tag">Checkout</span><span class="tag">Diseñá la tuya</span><span class="tag">Revendé</span><span class="tag">Mi cuenta</span><span class="tag">Panel admin</span></div></article>
+          <article class="tile"><p class="kicker">Panel de administración</p><p>Productos con stock por color y talle, pedidos (preparando, enviado, entregado) con seguimiento del envío, zonas de envío, datos de transferencia y la ficha de producción de cada remera personalizada.</p></article>
+        </div>
+      </div>
+      <div class="strip notranslate" translate="no" aria-label="Tecnologías de Reed"><span class="tag">React 19</span><span class="tag">React Router 7</span><span class="tag">Vite</span><span class="tag">Node.js · Express 5</span><span class="tag">MongoDB Atlas</span><span class="tag">Mercado Pago</span><span class="tag">OpenAI Images</span><span class="tag">JWT · bcrypt</span><span class="tag">Vercel</span></div>
+      <p class="kicker" style="margin:40px 0 14px">Pantallas de la tienda</p>
+      <div class="gallery gallery-wide" data-kicker="Reed" data-etiqueta="Pantalla" data-titulo="Tienda online" data-org="reed-project-gilt.vercel.app" data-estado="En línea">
+        <a href="img/reed/inicio.jpg" target="_blank" rel="noopener"><img src="img/reed/inicio.jpg" alt="Inicio de Reed: portada con fotos de la colección oversize" loading="lazy"></a>
+        <a href="img/reed/disena.jpg" target="_blank" rel="noopener"><img src="img/reed/disena.jpg" alt="Diseñá tu remera: vista previa de la remera, elección de modelo y precio al instante" loading="lazy"></a>
+        <a href="img/reed/tienda.jpg" target="_blank" rel="noopener"><img src="img/reed/tienda.jpg" alt="Toda la tienda: filtros por categoría, talle y color con la grilla de productos" loading="lazy"></a>
+        <a href="img/reed/revende.jpg" target="_blank" rel="noopener"><img src="img/reed/revende.jpg" alt="Revendé con Reed: packs con precio cerrado para emprendedores" loading="lazy"></a>
+      </div>
+    </section>
+
+    <section id="caso-piaceres">
+      <div class="sec-head">
+        <div><p class="kicker">Caso de estudio · <span class="notranslate" translate="no">Piaceres</span></p><h2>La carta, el pedido y el pago en el celular</h2></div>
+        <p class="sub">Sitio para un restaurante con seis sucursales en Tucumán: carta online, pedidos para delivery, retiro o en el salón, y pago con Mercado Pago.</p>
+      </div>
+      <div class="case">
+        <div class="case-col case-col-left">
+          <article class="tile case-item"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><h3>El desafío</h3><p>Que el cliente pueda ver la carta, elegir la sucursal que le queda más cerca y pedir o pagar desde el celular, sin llamar por teléfono.</p></div></article>
+          <article class="tile case-item"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><h3>Sucursal más cercana</h3><p>Con "Usar mi ubicación" el sitio calcula la distancia a cada sucursal y elige la más cercana. El tiempo y el costo del envío cambian según cuál elijas.</p></div></article>
+          <article class="tile case-item"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><path d="M14 14h2v2h-2zM18 18h2v2h-2zM14 18h2M18 14h2"/></svg></span><div><h3>Pedí desde la mesa</h3><p>Cada mesa tiene un QR que abre la carta en modo salón con su número. Una página interna genera e imprime los QR de todas las mesas.</p></div></article>
+        </div>
+        <div class="tile case-hero">
+          <img src="img/piaceres/celular.jpg" alt="Inicio de Piaceres en el celular: plato destacado, botón para pedir y modos delivery, retiro y salón" loading="lazy" style="object-position:center top">
+          <div class="glass">
+            <span class="brandmini notranslate" translate="no"><i></i>Piaceres</span>
+            <span class="status live" style="align-self:flex-start">Sitio web</span>
+            <b>Pensado primero para el celular, con la navegación abajo al alcance del pulgar.</b>
+          </div>
+        </div>
+        <div class="case-col">
+          <article class="tile case-decision"><p class="kicker">Decisión de diseño</p><h3>El precio lo pone el servidor</h3><p>El navegador solo manda qué platos se piden. El servidor recalcula los precios, crea el pago en Mercado Pago y guarda el pedido. Un webhook con firma confirma cuando se aprobó.</p></article>
+          <article class="tile"><p class="kicker">Secciones</p><div class="stackgrid"><span class="tag">Inicio</span><span class="tag">Carta</span><span class="tag">Plato</span><span class="tag">Pedido</span><span class="tag">Sucursales</span><span class="tag">Historia</span><span class="tag">Mesa con QR</span></div></article>
+          <article class="tile"><p class="kicker">Detalles</p><p>Filtros por vegano y sin TACC, buscador, promos del día, notas para la cocina en cada plato, propina opcional y pedido en efectivo que se avisa por WhatsApp.</p></article>
+        </div>
+      </div>
+      <div class="strip notranslate" translate="no" aria-label="Tecnologías de Piaceres"><span class="tag">React</span><span class="tag">Vite</span><span class="tag">React Router</span><span class="tag">Mercado Pago</span><span class="tag">Vercel Functions</span><span class="tag">PostgreSQL (Neon)</span><span class="tag">Geolocalización</span><span class="tag">QR</span></div>
+      <p class="kicker" style="margin:40px 0 14px">Pantallas del sitio</p>
+      <div class="gallery gallery-wide" data-kicker="Piaceres" data-etiqueta="Pantalla" data-titulo="Sitio del restaurante" data-org="piaceres-resto.vercel.app" data-estado="En línea">
+        <a href="img/proyectos/piaceres-2.jpg" target="_blank" rel="noopener"><img src="img/proyectos/piaceres-2.jpg" alt="Inicio de Piaceres: plato destacado, pedido y promos del día" loading="lazy"></a>
+        <a href="img/piaceres/carta.jpg" target="_blank" rel="noopener"><img src="img/piaceres/carta.jpg" alt="La carta: buscador, categorías, filtros y platos en promo" loading="lazy"></a>
+        <a href="img/piaceres/historia.jpg" target="_blank" rel="noopener"><img src="img/piaceres/historia.jpg" alt="Historia del restaurante: la cocina de Sofía" loading="lazy"></a>
+      </div>
     </section>
 
     <section id="contacto">
