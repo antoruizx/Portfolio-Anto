@@ -7,7 +7,7 @@
 /* ---------- BITÁCORA: para sumar una novedad, agregá un objeto arriba de todo.
    Con proyecto:"id" aparece el botón "Ver caso de estudio" (el id es el del proyecto en PROYECTOS) ---------- */
 const BITACORA = [
-  { fecha:"Dic 2026", tipo:"Formación", titulo:"Terminé de cursar la Tecnicatura", texto:"Tecnicatura Universitaria en Programación, UTN: todas las materias cursadas. Algunas ya están aprobadas y otras esperan la nota final." },
+  { fecha:"Dic 2026", tipo:"Formación", titulo:"Terminé de cursar la Tecnicatura", texto:"Tecnicatura Universitaria en Programación (UTN), 2024–2026. Cursado completo. Trabajo Final (POLARIS) aprobado en la FAPPE 2026. Título en trámite." },
   { fecha:"Nov 2026", tipo:"Formación", titulo:"Trabajo Final Integrador aprobado", proyecto:"polaris", texto:"POLARIS, el proyecto que presentamos en la FAPPE, quedó aprobado como nuestro Trabajo Final Integrador (TFI) de la carrera." },
   { fecha:"Nov 2026", tipo:"Proyecto", titulo:"Indira Style, panel de control", proyecto:"indira", texto:"Sistema interno para una tienda de ropa de Tucumán (cliente real): stock, ventas, señas, caja diaria, clientas, estadísticas y calendario comercial. Entregado en 2 semanas, con la carga inicial de todo el stock, y ya instalado en el local con su manual de usuario." },
   { fecha:"7 nov 2026", tipo:"Evento", titulo:"Presentamos POLARIS en la FAPPE", proyecto:"polaris", texto:"Feria de proyectos de la UTN Tucumán. Mostramos la maqueta funcionando, con sensores, luces y el sistema en vivo. Somos un equipo de 4: 3 estudiantes de Programación y 1 de Ingeniería Electrónica." },
