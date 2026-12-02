@@ -47,6 +47,8 @@
   if(translated) document.querySelectorAll('a[href="cv/Nadia-Antonella-Ruiz-CV.pdf"]').forEach(l=>{
     l.href='cv/Nadia-Antonella-Ruiz-CV-EN.pdf'; l.download='Nadia-Antonella-Ruiz-Resume.pdf';
   });
+  // y el link aparte "CV en inglés" sobra
+  if(translated){ const en=document.getElementById('cv-en'); if(en) en.hidden=true; }
 
   // Cargar Google Translate solo si hace falta
   if(translated){
