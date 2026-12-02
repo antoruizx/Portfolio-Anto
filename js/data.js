@@ -47,6 +47,6 @@ const PROYECTOS = [
   { id:"reed", titulo:"Reed", img:"img/proyectos/reed-2026.jpg", link:"https://reed-project-gilt.vercel.app/",
     texto:"Tienda online de ropa unisex con pago por Mercado Pago o transferencia, envío por zonas y seguimiento del pedido. Tiene un diseñador de remeras donde ves la prenda con tu diseño (de Reed, propio o creado con IA) y el precio al instante, packs para revendedores y un panel para manejar productos, stock y pedidos.",
     stack:["React","Express","MongoDB","Mercado Pago"] },
-  { id:"piaceres", titulo:"Piaceres", imgs:["img/proyectos/piaceres-2.jpg", "img/proyectos/piaceres-3.jpg", "img/proyectos/piaceres-4.jpg", "img/proyectos/piaceres-1.jpg"], link:"https://piaceres-resto.vercel.app/",
+  { id:"piaceres", titulo:"Piaceres", img:"img/proyectos/piaceres-2.jpg", link:"https://piaceres-resto.vercel.app/",
     texto:"Sitio para un restaurante con carta completa por categorías y buscador, filtro por sucursal según tu ubicación y pedidos para delivery, retiro o en el salón, con pago integrado por Mercado Pago.", stack:["Carta online","Filtro por sucursal","Pedidos","Mercado Pago"] }
 ];
