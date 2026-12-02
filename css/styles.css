@@ -340,7 +340,8 @@ a.cert-btn{text-decoration:none}
 /* contacto */
 .contact{display:grid;grid-template-columns:1.2fr 1fr;gap:20px;align-items:stretch}
 .contact .tile h2{margin-bottom:14px}
-.mail-alt{margin:14px 0 0;font-size:14px;color:var(--muted)}
+.tile .mail-alt{margin:22px 0 0;font-size:14px}
+.mail-alt a{margin-left:6px}
 .mail-alt a{color:var(--accent-soft)}
 .mailbox{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:22px}
 .mail{font-family:var(--mono);font-size:15px;padding:12px 14px;border-radius:12px;background:rgba(0,0,0,.3);border:1px solid var(--line);user-select:all;min-width:0;overflow-wrap:anywhere}
