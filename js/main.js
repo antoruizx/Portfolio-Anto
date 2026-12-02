@@ -50,7 +50,7 @@
       <div class="proj-body">
         ${p.destacado?'<span class="feat-badge">Proyecto destacado</span>':''}<h3>${esc(p.titulo)}</h3><p>${esc(p.texto)}</p>
         <div class="proj-foot"><div class="stackgrid notranslate" translate="no">${p.stack.map(s=>`<span class="tag">${esc(s)}</span>`).join('')}</div>
-        <span style="display:flex;gap:16px;flex-wrap:wrap">${p.caso?'<a class="go" href="#caso-${p.id}">Caso de estudio ↓</a>':''}<a class="go" href="${p.link}" target="_blank" rel="noopener">Ver proyecto ↗</a></span></div>
+        <span style="display:flex;gap:16px;flex-wrap:wrap">${p.caso?'<a class="go" href="#caso-${p.id}">Caso de estudio ↓</a>':''}${p.link?`<a class="go" href="${p.link}" target="_blank" rel="noopener">Ver proyecto ↗</a>`:''}</span></div>
       </div>
     </article>`).join('');
 
@@ -270,16 +270,6 @@
     card.style.setProperty('--gx',x*100+'%'); card.style.setProperty('--gy',y*100+'%'); card.style.setProperty('--ang',(200+(x-.5)*80)+'deg');
   });
   card.addEventListener('pointerleave',()=>{card.style.transition='transform .6s cubic-bezier(.2,.8,.2,1)';card.style.transform='';setTimeout(()=>card.style.transition='',600);});
-
-  /* ---------- cuenta regresiva FAPPE (7 nov 2026, hora Argentina) ---------- */
-  const target=new Date('2026-11-07T09:00:00-03:00').getTime();
-  const cd=document.getElementById('count');
-  function tick(){
-    const ms=Math.max(0,target-Date.now());
-    cd.querySelector('[data-k=d]').textContent=String(Math.floor(ms/864e5)).padStart(2,'0');
-    cd.querySelector('[data-k=h]').textContent=String(Math.floor(ms/36e5)%24).padStart(2,'0');
-  }
-  tick(); setInterval(tick,30000);
 
   /* ---------- copiar email ---------- */
   const toast=document.getElementById('toast');

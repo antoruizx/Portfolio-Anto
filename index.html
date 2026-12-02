@@ -123,20 +123,17 @@
           <a class="go" href="https://www.arsuma.com.ar/" target="_blank" rel="noopener" style="display:inline-block;margin-top:16px">Visitar ARsuma ↗</a>
         </article>
         <article class="tile t-count">
-          <span class="status">Próximo evento</span>
-          <h3><span class="notranslate" translate="no">POLARIS</span> en la FAPPE</h3>
-          <p>Presentamos nuestro proyecto en equipo.</p>
-          <div class="count" id="count" aria-label="Cuenta regresiva al 7 de noviembre">
-            <div><b data-k="d">--</b><small>días</small></div>
-            <div><b data-k="h">--</b><small>horas</small></div>
-          </div>
+          <span class="status live">TFI aprobado</span>
+          <h3><span class="notranslate" translate="no">POLARIS</span>, nuestro Trabajo Final</h3>
+          <p>Lo presentamos en la FAPPE 2026 y quedó aprobado como Trabajo Final Integrador de la carrera.</p>
+          <a class="go" href="#caso-polaris" style="display:inline-block;margin-top:auto;padding-top:16px">Ver el proyecto ↓</a>
         </article>
         <article class="tile t-third">
           <span class="status">Tecnicatura</span>
-          <h3>Último tramo de la carrera</h3>
-          <p>Tecnicatura Universitaria en Programación, UTN.</p>
-          <div class="progress" aria-hidden="true"><span style="width:94%"></span></div>
-          <div class="progress-label"><span>2024</span><span>Fin de 2026</span></div>
+          <h3>Cursado completo</h3>
+          <p>Todas las materias cursadas: algunas ya aprobadas y otras esperando la nota final.</p>
+          <div class="progress" aria-hidden="true"><span style="width:100%"></span></div>
+          <div class="progress-label"><span>2024</span><span>Cursado 2026 ✓</span></div>
         </article>
         <article class="tile t-third">
           <span class="status live">En desarrollo</span>
@@ -172,6 +169,44 @@
       <div class="projects" id="projects"></div>
       <div class="strip" aria-label="Tecnologías">
         <span class="tag">HTML · CSS</span><span class="tag">JavaScript</span><span class="tag">React</span><span class="tag">Vite</span><span class="tag">Tailwind</span><span class="tag">Bootstrap</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">C#</span><span class="tag">ASP.NET Core</span><span class="tag">PostgreSQL</span><span class="tag">MySQL</span><span class="tag">MongoDB</span><span class="tag">Firebase</span><span class="tag">Python</span><span class="tag">AWS</span><span class="tag">Docker</span><span class="tag">Terraform</span><span class="tag">Postman</span><span class="tag">GitHub</span>
+      </div>
+    </section>
+
+    <section id="caso-polaris">
+      <div class="sec-head">
+        <div><p class="kicker">Caso de estudio · <span class="notranslate" translate="no">POLARIS</span></p><h2>Nuestro Trabajo Final, presentado en la FAPPE</h2></div>
+        <p class="sub">Sistema inteligente de localización de productos y gestión de espacios mediante iluminación conectada. Lo hicimos en un equipo de 5 integrantes y quedó aprobado como Trabajo Final Integrador de la Tecnicatura.</p>
+      </div>
+      <div class="case">
+        <div class="case-col case-col-left">
+          <article class="tile case-item"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><h3>El problema</h3><p>Encontrar lugar en un estacionamiento lleva tiempo: el conductor da vueltas sin saber qué plazas están libres.</p></div></article>
+          <article class="tile case-item"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5a10 10 0 0 1 14 0"/><path d="M8.5 15.5a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r="1"/></svg></span><div><h3>Sensores y luces</h3><p>Un ESP32 lee un sensor ultrasónico por plaza y prende un LED: verde libre, rojo ocupada y azul reservada para quien viene en camino.</p></div></article>
+          <article class="tile case-item"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><path d="M14 14h2v2h-2zM18 18h2v2h-2zM14 18h2M18 14h2"/></svg></span><div><h3>Tótem en la entrada</h3><p>Al detectar un auto, el tótem muestra un QR: el cliente elige su plaza desde el celular y sube la barrera. Al salir, se emite el ticket solo.</p></div></article>
+        </div>
+        <div class="tile case-hero">
+          <img src="img/fappe/maqueta.jpg" alt="Maqueta de POLARIS en la FAPPE: barrera, plazas con LED y la notebook con el monitor en vivo" loading="lazy" style="object-position:center 78%">
+          <div class="glass">
+            <span class="brandmini notranslate" translate="no"><i></i>POLARIS</span>
+            <span class="status live" style="align-self:flex-start">TFI aprobado</span>
+            <b>Maqueta real funcionando en la feria, conectada por WiFi al sistema.</b>
+          </div>
+        </div>
+        <div class="case-col">
+          <article class="tile case-decision"><p class="kicker">Trabajo en equipo</p><h3>5 integrantes, software y hardware</h3><p>Compañeros de la Tecnicatura y un integrante de Ingeniería Electrónica: diseñamos juntos la web, la API, el firmware y la placa con su plano de conexiones.</p></article>
+          <article class="tile"><p class="kicker">Módulos</p><div class="stackgrid notranslate" translate="no"><span class="tag">Monitor en vivo</span><span class="tag">Tótem QR</span><span class="tag">Tarifas</span><span class="tag">Socios y VIP</span><span class="tag">Dashboard</span><span class="tag">Simulador 3D</span><span class="tag">Maqueta</span></div></article>
+          <article class="tile"><p class="kicker">Simulación o maqueta real</p><p>Sin hardware, la web simula los sensores y muestra el estacionamiento en 3D. Con la maqueta conectada, manda el ESP32 y una prueba guiada verifica cada sensor y LED.</p></article>
+        </div>
+      </div>
+      <div class="strip" aria-label="Tecnologías de POLARIS"><span class="tag">ESP32</span><span class="tag">Sensores HC-SR04</span><span class="tag">LEDs WS2812B</span><span class="tag">C# · ASP.NET Core</span><span class="tag">PostgreSQL</span><span class="tag">React + TypeScript</span><span class="tag">Three.js</span><span class="tag">Docker</span></div>
+      <p class="kicker" style="margin:40px 0 14px">Fotos de la FAPPE 2026</p>
+      <div class="gallery">
+        <a href="img/fappe/equipo.jpg" target="_blank" rel="noopener"><img src="img/fappe/equipo.jpg" alt="Parte del equipo de POLARIS en el stand de la FAPPE" loading="lazy"></a>
+        <a href="img/fappe/maqueta.jpg" target="_blank" rel="noopener"><img src="img/fappe/maqueta.jpg" alt="Maqueta del estacionamiento con barrera, plazas y la electrónica a la vista" loading="lazy"></a>
+        <a href="img/fappe/monitor.jpg" target="_blank" rel="noopener"><img src="img/fappe/monitor.jpg" alt="Monitor en vivo de POLARIS: plazas libres, sensores, tótem de la entrada y simulador 3D" loading="lazy"></a>
+        <a href="img/fappe/banner.jpg" target="_blank" rel="noopener"><img src="img/fappe/banner.jpg" alt="Banner de la FAPPE 2026 en la UTN Facultad Regional Tucumán" loading="lazy"></a>
+        <a href="img/fappe/stand.jpg" target="_blank" rel="noopener"><img src="img/fappe/stand.jpg" alt="Selfie en el stand, con el afiche de POLARIS detrás" loading="lazy"></a>
+        <a href="img/fappe/companeras.jpg" target="_blank" rel="noopener"><img src="img/fappe/companeras.jpg" alt="Selfie con una compañera del equipo frente al afiche" loading="lazy"></a>
+        <a href="img/fappe/publico.jpg" target="_blank" rel="noopener"><img src="img/fappe/publico.jpg" alt="Selfie entre el público de la feria" loading="lazy"></a>
       </div>
     </section>
 

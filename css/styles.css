@@ -381,3 +381,11 @@ footer .flag{width:21px;height:14px;border-radius:2px;box-shadow:0 0 0 1px rgba(
 iframe.skiptranslate,.goog-te-banner-frame,#goog-gt-tt,.goog-te-balloon-frame,.VIpgJd-ZVi9od-ORHb-OEVmcd,.VIpgJd-yAWNEb-L7lbkb{display:none!important}
 body{top:0!important}
 font{background:none!important;box-shadow:none!important}
+
+/* galería de fotos (caso POLARIS) */
+.gallery{columns:4 220px;column-gap:12px}
+.gallery a{display:block;margin-bottom:12px;break-inside:avoid;border-radius:14px;overflow:hidden;border:1px solid var(--line);transition:border-color .3s}
+.gallery a:hover{border-color:var(--line-strong)}
+.gallery img{display:block;width:100%;height:auto;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.gallery a:hover img{transform:scale(1.04)}
+@media (prefers-reduced-motion: reduce){.gallery a:hover img{transform:none}}
