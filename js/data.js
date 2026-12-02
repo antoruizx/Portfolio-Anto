@@ -9,7 +9,7 @@
 const BITACORA = [
   { fecha:"Dic 2026", tipo:"Formación", titulo:"Terminé de cursar la Tecnicatura", texto:"Tecnicatura Universitaria en Programación, UTN: todas las materias cursadas. Algunas ya están aprobadas y otras esperan la nota final." },
   { fecha:"Nov 2026", tipo:"Formación", titulo:"Trabajo Final Integrador aprobado", proyecto:"polaris", texto:"POLARIS, el proyecto que presentamos en la FAPPE, quedó aprobado como nuestro Trabajo Final Integrador (TFI) de la carrera." },
-  { fecha:"7 nov 2026", tipo:"Evento", titulo:"Presentamos POLARIS en la FAPPE", proyecto:"polaris", texto:"Feria de proyectos de la UTN Tucumán. Mostramos la maqueta funcionando, con sensores, luces y el sistema en vivo. Somos un equipo de 4: compañeros de la carrera y un integrante de Ingeniería Electrónica." },
+  { fecha:"7 nov 2026", tipo:"Evento", titulo:"Presentamos POLARIS en la FAPPE", proyecto:"polaris", texto:"Feria de proyectos de la UTN Tucumán. Mostramos la maqueta funcionando, con sensores, luces y el sistema en vivo. Somos un equipo de 4: 3 estudiantes de Programación y 1 de Ingeniería Electrónica." },
   { fecha:"Oct 2026", tipo:"Proyecto", titulo:"ARsuma, red de puntos de Tucumán", proyecto:"arsuma", texto:"Desarrollé ARsuma, una red de puntos y premios para comercios de Tucumán, impulsada por la Federación Económica de Tucumán.", estado:"now" },
   { fecha:"2026", tipo:"Proyecto", titulo:"Foja", proyecto:"foja", texto:"Sistema de gestión para estudios jurídicos (antes Legal Management System) con ASP.NET Core Web API, Entity Framework Core, PostgreSQL y React + Vite." },
   { fecha:"2025", tipo:"Formación", titulo:"Bootcamp AWS DevOps", cert:"aws", texto:"Globant · Academia Desafío LATAM. Infraestructura en la nube, CI/CD y automatización. Aprobado con certificación." },
@@ -38,7 +38,7 @@ const PROYECTOS = [
     stack:["Puntos con QR","Multi-comercio","Panel de la red","Informes en Excel"] },
   { id:"polaris", titulo:"POLARIS", caso:true,
     imgs:["img/fappe/portada.jpg", "img/fappe/equipo.jpg", "img/fappe/maqueta.jpg", "img/fappe/monitor.jpg"],
-    texto:"Estacionamiento inteligente con ESP32: sensores que detectan cada auto, luces LED que muestran las plazas libres, un tótem con QR en la entrada y un panel con tarifas, socios y recaudación. Proyecto en equipo de 4 integrantes, aprobado como Trabajo Final Integrador.",
+    texto:"Estacionamiento inteligente con ESP32: sensores que detectan cada auto, luces LED que muestran las plazas libres, un tótem con QR en la entrada y un panel con tarifas, socios y recaudación. Proyecto en equipo de 4 integrantes (3 de Programación y 1 de Ingeniería Electrónica), aprobado como Trabajo Final Integrador.",
     stack:["ESP32","ASP.NET Core","React","Three.js"] },
   { id:"foja", titulo:"Foja", caso:true, imgs:["img/proyectos/foja-1.jpg","img/proyectos/foja-2.jpg"], link:"https://foja-juridica.netlify.app/",
     texto:"Sistema de gestión para estudios jurídicos: clientes, casos, seguimiento de tareas y login con tokens. Frontend y backend propios.", stack:["ASP.NET Core","EF Core","PostgreSQL","React"] },
