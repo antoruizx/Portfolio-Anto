@@ -33,20 +33,20 @@ const CERTS = {
 };
 
 const PROYECTOS = [
-  { id:"indira", titulo:"Indira Style · Panel de control", caso:true, link:"https://indira-style.vercel.app/", imgs:["img/proyectos/indira-1.jpg", "img/proyectos/indira-2.jpg"],
+  { id:"indira", titulo:"Indira Style · Panel de control", caso:true, link:"https://indira-style.vercel.app/", repo:"https://github.com/antoruizx/Indira-Style-Panel", imgs:["img/proyectos/indira-1.jpg", "img/proyectos/indira-2.jpg"],
     texto:"Sistema interno para una tienda de ropa de Tucumán, hecho para un cliente real. Stock con código por prenda e importación desde Excel, caja registradora con pagos combinados, señas, caja diaria con cierre y comprobantes en PDF, fichas de clientas, estadísticas con sugerencias de reposición y un calendario de fechas comerciales. Funciona en la computadora del local, sin pagar servidor, y con NetBird se usa desde todos los dispositivos con los cambios en tiempo real. Tiene usuarios y permisos, registro de actividad y respaldos automáticos en Google Drive. Lo que viene: tickets fiscales con ARCA.",
     stack:["React","Node.js","SQLite","Excel · PDF"] },
   { id:"polaris", titulo:"POLARIS", caso:true,
-    img:"img/fappe/equipo.jpg", link:"https://github.com/lucianojfernandez11/polaris",
+    img:"img/fappe/equipo.jpg", repo:"https://github.com/lucianojfernandez11/polaris",
     texto:"Estacionamiento inteligente con ESP32: sensores que detectan cada auto, luces LED que muestran las plazas libres, un tótem con QR en la entrada y un panel con tarifas, socios y recaudación. Proyecto en equipo de 4 integrantes (3 de Programación y 1 de Ingeniería Electrónica), aprobado como Trabajo Final Integrador.",
     stack:["ESP32","ASP.NET Core","React","Three.js"] },
-  { id:"foja", titulo:"Foja", caso:true, imgs:["img/proyectos/foja-1.jpg","img/proyectos/foja-2.jpg"], link:"https://foja-legal-system-management.vercel.app/login",
+  { id:"foja", titulo:"Foja", caso:true, imgs:["img/proyectos/foja-1.jpg","img/proyectos/foja-2.jpg"], link:"https://foja-legal-system-management.vercel.app/login", repo:"https://github.com/antoruizx/foja-legal-management-system",
     texto:"Sistema de gestión para estudios jurídicos: clientes, casos, seguimiento de tareas y login con tokens. Frontend y backend propios.", stack:["ASP.NET Core","EF Core","PostgreSQL","React"] },
   { id:"morandi", titulo:"Morandi & Asociados", caso:true, img:"img/proyectos/morandi-1.jpg", link:"https://morandi-asoc.vercel.app/", repo:"https://github.com/antoruizx/Morandi-Asoc",
     texto:"Landing page para estudios jurídicos: áreas de práctica, equipo, preguntas frecuentes y un formulario que arma la consulta y la envía por WhatsApp o mail. Disponible en español, inglés y portugués.", stack:["React","TypeScript","Tailwind CSS","Vite"] },
-  { id:"reed", titulo:"Reed", caso:true, img:"img/proyectos/reed-2026.jpg", link:"https://reed-project-gilt.vercel.app/",
+  { id:"reed", titulo:"Reed", caso:true, img:"img/proyectos/reed-2026.jpg", link:"https://reed-project-gilt.vercel.app/", repo:"https://github.com/antoruizx/Reed-Page",
     texto:"Tienda online de ropa unisex con pago por Mercado Pago o transferencia, envío por zonas y seguimiento del pedido. Tiene un diseñador de remeras donde ves la prenda con tu diseño (de Reed, propio o creado con IA) y el precio al instante, packs para revendedores y un panel para manejar productos, stock y pedidos.",
     stack:["React","Express","MongoDB","Mercado Pago"] },
-  { id:"piaceres", titulo:"Piaceres", caso:true, img:"img/proyectos/piaceres-2.jpg", link:"https://piaceres-resto.vercel.app/",
+  { id:"piaceres", titulo:"Piaceres", caso:true, img:"img/proyectos/piaceres-2.jpg", link:"https://piaceres-resto.vercel.app/", repo:"https://github.com/antoruizx/Piaceres-resto",
     texto:"Sitio para un restaurante con carta completa por categorías y buscador, filtro por sucursal según tu ubicación y pedidos para delivery, retiro o en el salón, con pago integrado por Mercado Pago.", stack:["Carta online","Filtro por sucursal","Pedidos","Mercado Pago"] }
 ];
