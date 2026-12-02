@@ -38,7 +38,7 @@ const PROYECTOS = [
     imgs:["img/proyectos/arsuma-1.jpg", "img/proyectos/arsuma-2.jpg", "img/proyectos/arsuma-3.jpg", "img/proyectos/arsuma-4.jpg"],
     texto:"Red de puntos y premios para comercios de Tucumán, impulsada por la Federación Económica de Tucumán. Los clientes suman puntos con QR y canjean premios; cada comercio tiene su panel y la Federación ve las métricas de toda la red, con alertas y sugerencias de qué hacer.",
     stack:["Puntos con QR","Multi-comercio","Panel de la red","Informes en Excel"] },
-  { id:"indira", titulo:"Indira Style · Panel de control", imgs:["img/proyectos/indira-1.jpg", "img/proyectos/indira-2.jpg"],
+  { id:"indira", titulo:"Indira Style · Panel de control", caso:true, imgs:["img/proyectos/indira-1.jpg", "img/proyectos/indira-2.jpg"],
     texto:"Sistema interno para una tienda de ropa de Tucumán, hecho para un cliente real. Stock con código por prenda e importación desde Excel, caja registradora con pagos combinados, señas, caja diaria con cierre y comprobantes en PDF, fichas de clientas, estadísticas con sugerencias de reposición y un calendario de fechas comerciales. Funciona en la computadora del local, sin pagar servidor, con usuarios y permisos, registro de actividad y respaldos automáticos en Google Drive.",
     stack:["React","Node.js","SQLite","Excel · PDF"] },
   { id:"polaris", titulo:"POLARIS", caso:true,

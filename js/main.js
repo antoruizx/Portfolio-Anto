@@ -248,7 +248,7 @@
     imgBox.classList.toggle('is-photo', !!c.foto);
     showPage=k=>{
       pageNow=k;
-      if(c.foto) document.getElementById('certKicker').textContent='FAPPE 2026 · Foto '+(k+1)+' de '+c.imgs.length;
+      if(c.foto) document.getElementById('certKicker').textContent=c.kicker+' · '+(c.etiqueta||'Foto')+' '+(k+1)+' de '+c.imgs.length;
       imgBox.innerHTML=`<img src="${c.imgs[k]}" alt="${esc(c.alts?c.alts[k]:c.paginas[k]+' de '+c.titulo)}">`;
       imgBox.classList.remove('swap'); imgBox.offsetWidth; imgBox.classList.add('swap');
       tabs.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',i===k));
@@ -266,17 +266,17 @@
     const c=CERTS[id]; if(!c) return;
     openCard({kicker:'Certificación · '+c.anio, titulo:c.titulo, org:c.org, estado:'Aprobada', imgs:c.imgs, paginas:c.paginas});
   }
-  // Fotos de la galería de la FAPPE
-  const fotos=[...document.querySelectorAll('.gallery a')];
-  function openFoto(k){
-    openCard({kicker:'FAPPE 2026', titulo:'POLARIS en la FAPPE', org:'UTN · Facultad Regional Tucumán',
-      estado:'TFI aprobado', foto:true, imgs:fotos.map(a=>a.getAttribute('href')),
-      alts:fotos.map(a=>a.querySelector('img').alt), paginas:fotos.map((_,i)=>String(i+1))}, k);
+  // Galerías de fotos: cada .gallery dice en data-* qué mostrar en la tarjeta
+  function openFoto(a){
+    const g=a.closest('.gallery'), fotos=[...g.querySelectorAll('a')], d=g.dataset;
+    openCard({kicker:d.kicker, etiqueta:d.etiqueta, titulo:d.titulo, org:d.org, estado:d.estado, foto:true,
+      imgs:fotos.map(x=>x.getAttribute('href')), alts:fotos.map(x=>x.querySelector('img').alt),
+      paginas:fotos.map((_,i)=>String(i+1))}, fotos.indexOf(a));
   }
   function closeCert(){ modal.hidden=true; document.body.style.overflow=''; lastFocus&&lastFocus.focus&&lastFocus.focus(); }
   document.addEventListener('click',e=>{
     const b=e.target.closest('[data-cert]'); if(b){openCert(b.dataset.cert);return;}
-    const f=e.target.closest('.gallery a'); if(f && !e.ctrlKey && !e.metaKey && !e.shiftKey){e.preventDefault();openFoto(fotos.indexOf(f));return;}
+    const f=e.target.closest('.gallery a'); if(f && !e.ctrlKey && !e.metaKey && !e.shiftKey){e.preventDefault();openFoto(f);return;}
     if(e.target.closest('[data-close]')) closeCert();
   });
   document.addEventListener('keydown',e=>{

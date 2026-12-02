@@ -198,12 +198,48 @@
       </div>
       <div class="strip" aria-label="Tecnologías de POLARIS"><span class="tag">ESP32</span><span class="tag">Sensores HC-SR04</span><span class="tag">LEDs WS2812B</span><span class="tag">C# · ASP.NET Core</span><span class="tag">PostgreSQL</span><span class="tag">React + TypeScript</span><span class="tag">Three.js</span><span class="tag">Docker</span></div>
       <p class="kicker" style="margin:40px 0 14px">Fotos de la FAPPE 2026</p>
-      <div class="gallery">
+      <div class="gallery" data-kicker="FAPPE 2026" data-titulo="POLARIS en la FAPPE" data-org="UTN · Facultad Regional Tucumán" data-estado="TFI aprobado">
         <a href="img/fappe/equipo.jpg" target="_blank" rel="noopener"><img src="img/fappe/equipo.jpg" alt="Parte del equipo de POLARIS en el stand de la FAPPE" loading="lazy"></a>
         <a href="img/fappe/maqueta.jpg" target="_blank" rel="noopener"><img src="img/fappe/maqueta.jpg" alt="Maqueta del estacionamiento con barrera, plazas y la electrónica a la vista" loading="lazy"></a>
         <a href="img/fappe/monitor.jpg" target="_blank" rel="noopener"><img src="img/fappe/monitor.jpg" alt="Monitor en vivo de POLARIS: plazas libres, sensores, tótem de la entrada y simulador 3D" loading="lazy"></a>
         <a href="img/fappe/banner.jpg" target="_blank" rel="noopener"><img src="img/fappe/banner.jpg" alt="Banner de la FAPPE 2026 en la UTN Facultad Regional Tucumán" loading="lazy"></a>
         <a href="img/fappe/companeras.jpg" target="_blank" rel="noopener"><img src="img/fappe/companeras.jpg" alt="Selfie con una compañera del equipo frente al afiche" loading="lazy"></a>
+      </div>
+    </section>
+
+    <section id="caso-indira">
+      <div class="sec-head">
+        <div><p class="kicker">Caso de estudio · <span class="notranslate" translate="no">Indira Style</span></p><h2>Un panel para manejar una tienda de ropa</h2></div>
+        <p class="sub">Sistema interno para Indira Style, una tienda boho chic de Tucumán. Lo hice para un cliente real y lo entregué en 2 semanas, con todo el stock del local ya cargado.</p>
+      </div>
+      <div class="case">
+        <div class="case-col case-col-left">
+          <article class="tile case-item"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><h3>El desafío</h3><p>Llevar en un solo lugar el stock, las ventas, las señas y la caja del día, y que cualquiera del local lo pueda usar desde la compu o el celular.</p></div></article>
+          <article class="tile case-item"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></span><div><h3>Stock sin duplicados</h3><p>Cada combinación de nombre, talle y color es una prenda con su propio código. Si se carga una que ya existe, se suman unidades. También se importa y exporta en Excel.</p></div></article>
+          <article class="tile case-item"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M7 9.5v5M17 9.5v5"/></svg></span><div><h3>Caja que cierra sola</h3><p>Ventas con hasta 3 formas de pago combinadas y señas que reservan la prenda. Al cerrar el día se cuenta el efectivo y sale el comprobante en PDF y Excel.</p></div></article>
+        </div>
+        <div class="tile case-hero">
+          <img src="img/indira/celular.jpg" alt="Inicio del panel de Indira Style en el celular: saludo, accesos rápidos y lo vendido en el día" loading="lazy" style="object-position:center top">
+          <div class="glass">
+            <span class="brandmini notranslate" translate="no"><i></i>Indira Style</span>
+            <span class="status live" style="align-self:flex-start">Cliente real</span>
+            <b>También se usa desde el celular, con el mismo stock y la misma caja.</b>
+          </div>
+        </div>
+        <div class="case-col">
+          <article class="tile case-decision"><p class="kicker">Decisión de diseño</p><h3>Sin servidor que pagar</h3><p>La base de datos vive en la computadora del local, así que no hay costo mensual. Desde afuera se entra por una VPN sin abrir puertos, y los respaldos automáticos se copian a Google Drive.</p></article>
+          <article class="tile"><p class="kicker">Módulos</p><div class="stackgrid"><span class="tag">Stock</span><span class="tag">Movimientos</span><span class="tag">Ventas</span><span class="tag">Señas</span><span class="tag">Caja diaria</span><span class="tag">Clientas</span><span class="tag">Proveedores</span><span class="tag">Estadísticas</span><span class="tag">Calendario</span></div></article>
+          <article class="tile"><p class="kicker">Seguridad y control</p><p>Usuarios con contraseña encriptada y roles con permisos, un registro de actividad que no se puede borrar y reglas que impiden stock negativo o tocar una caja ya cerrada.</p></article>
+        </div>
+      </div>
+      <div class="strip notranslate" translate="no" aria-label="Tecnologías de Indira Style"><span class="tag">React</span><span class="tag">Vite</span><span class="tag">Node.js</span><span class="tag">SQLite</span><span class="tag">Excel (SheetJS)</span><span class="tag">PDF (jsPDF)</span><span class="tag">NetBird</span><span class="tag">Google Drive</span></div>
+      <p class="kicker" style="margin:40px 0 14px">Pantallas del panel · con datos de ejemplo</p>
+      <div class="gallery gallery-wide" data-kicker="Indira Style" data-etiqueta="Pantalla" data-titulo="Panel de control" data-org="Pantallas con datos de ejemplo" data-estado="Cliente real">
+        <a href="img/indira/stock.jpg" target="_blank" rel="noopener"><img src="img/indira/stock.jpg" alt="Stock: categorías, carga por código y listado de prendas con su ganancia" loading="lazy"></a>
+        <a href="img/indira/estadisticas.jpg" target="_blank" rel="noopener"><img src="img/indira/estadisticas.jpg" alt="Estadísticas: total vendido, ticket promedio, clienta del mes y prenda más vendida" loading="lazy"></a>
+        <a href="img/indira/caja.jpg" target="_blank" rel="noopener"><img src="img/indira/caja.jpg" alt="Caja diaria: apertura con fondo e historial de cierres con control de efectivo" loading="lazy"></a>
+        <a href="img/indira/marketing.jpg" target="_blank" rel="noopener"><img src="img/indira/marketing.jpg" alt="Calendario de ventas con fechas comerciales, feriados y eventos propios" loading="lazy"></a>
+        <a href="img/proyectos/indira-2.jpg" target="_blank" rel="noopener"><img src="img/proyectos/indira-2.jpg" alt="Pantalla de inicio de sesión del panel" loading="lazy"></a>
       </div>
     </section>
 
