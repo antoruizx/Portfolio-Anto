@@ -236,32 +236,57 @@
   /* ---------- modal de certificación 3D ---------- */
   const modal=document.getElementById('certModal'), card=document.getElementById('certCard');
   let lastFocus=null;
-  function openCert(id){
-    const c=CERTS[id]; if(!c) return;
+  let showPage=null, pageCount=0, pageNow=0;
+  // Abre la tarjeta flotante: c = {kicker, titulo, org, estado, imgs, paginas, foto}
+  function openCard(c, start=0){
     lastFocus=document.activeElement;
-    document.getElementById('certKicker').textContent='Certificación · '+c.anio;
+    document.getElementById('certKicker').textContent=c.kicker;
     document.getElementById('certTitle').textContent=c.titulo;
     document.getElementById('certOrg').textContent=c.org;
+    document.getElementById('certStatus').textContent=c.estado;
     const imgBox=document.getElementById('certImg'), tabs=document.getElementById('certTabs');
-    const show=k=>{
-      imgBox.innerHTML=`<img src="${c.imgs[k]}" alt="${esc(c.paginas[k])} de ${esc(c.titulo)}">`;
+    imgBox.classList.toggle('is-photo', !!c.foto);
+    showPage=k=>{
+      pageNow=k;
+      if(c.foto) document.getElementById('certKicker').textContent='FAPPE 2026 · Foto '+(k+1)+' de '+c.imgs.length;
+      imgBox.innerHTML=`<img src="${c.imgs[k]}" alt="${esc(c.alts?c.alts[k]:c.paginas[k]+' de '+c.titulo)}">`;
       imgBox.classList.remove('swap'); imgBox.offsetWidth; imgBox.classList.add('swap');
       tabs.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',i===k));
     };
-    tabs.innerHTML = c.imgs.length>1 ? c.paginas.map((n,k)=>`<button type="button" aria-pressed="${k===0}">${esc(n)}</button>`).join('') : '';
-    tabs.querySelectorAll('button').forEach((b,k)=>b.addEventListener('click',()=>show(k)));
-    show(0);
+    pageCount=c.imgs.length;
+    tabs.innerHTML = pageCount>1 ? c.paginas.map((n,k)=>`<button type="button" aria-pressed="false">${esc(n)}</button>`).join('') : '';
+    tabs.querySelectorAll('button').forEach((b,k)=>b.addEventListener('click',()=>showPage(k)));
+    showPage(start);
     card.style.animation='none'; card.offsetHeight; card.style.animation='';
     card.style.transform='';
     modal.hidden=false; document.body.style.overflow='hidden';
     document.getElementById('certX').focus();
   }
+  function openCert(id){
+    const c=CERTS[id]; if(!c) return;
+    openCard({kicker:'Certificación · '+c.anio, titulo:c.titulo, org:c.org, estado:'Aprobada', imgs:c.imgs, paginas:c.paginas});
+  }
+  // Fotos de la galería de la FAPPE
+  const fotos=[...document.querySelectorAll('.gallery a')];
+  function openFoto(k){
+    openCard({kicker:'FAPPE 2026', titulo:'POLARIS en la FAPPE', org:'UTN · Facultad Regional Tucumán',
+      estado:'TFI aprobado', foto:true, imgs:fotos.map(a=>a.getAttribute('href')),
+      alts:fotos.map(a=>a.querySelector('img').alt), paginas:fotos.map((_,i)=>String(i+1))}, k);
+  }
   function closeCert(){ modal.hidden=true; document.body.style.overflow=''; lastFocus&&lastFocus.focus&&lastFocus.focus(); }
   document.addEventListener('click',e=>{
     const b=e.target.closest('[data-cert]'); if(b){openCert(b.dataset.cert);return;}
+    const f=e.target.closest('.gallery a'); if(f && !e.ctrlKey && !e.metaKey && !e.shiftKey){e.preventDefault();openFoto(fotos.indexOf(f));return;}
     if(e.target.closest('[data-close]')) closeCert();
   });
-  document.addEventListener('keydown',e=>{ if(e.key==='Escape' && !modal.hidden) closeCert(); });
+  document.addEventListener('keydown',e=>{
+    if(modal.hidden) return;
+    if(e.key==='Escape') closeCert();
+    else if(pageCount>1 && (e.key==='ArrowRight'||e.key==='ArrowLeft')){
+      const k=(pageNow+(e.key==='ArrowRight'?1:-1)+pageCount)%pageCount;
+      showPage(k);
+    }
+  });
   card.addEventListener('animationend',()=>{card.style.animation='none';});
   card.addEventListener('pointermove',e=>{
     if(reduce||e.pointerType==='touch') return;

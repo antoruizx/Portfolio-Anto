@@ -389,3 +389,6 @@ font{background:none!important;box-shadow:none!important}
 .gallery img{display:block;width:100%;height:auto;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
 .gallery a:hover img{transform:scale(1.04)}
 @media (prefers-reduced-motion: reduce){.gallery a:hover img{transform:none}}
+.cert-img.is-photo{background:#0d0b14}
+.cert-img.is-photo img{max-height:64vh}
+.gallery a{cursor:zoom-in}
